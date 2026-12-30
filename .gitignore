@@ -1,0 +1,9 @@
+# Written by Claude Code when it loads the mod
+**/.claude-plugin/types/
+node_modules/
+.gstack/
+.claude/
+*.log
+
+# Original design notes, kept local; the published version is docs/DESIGN.md
+docs/designs/quota-pace.md

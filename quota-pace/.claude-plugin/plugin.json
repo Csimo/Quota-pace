@@ -1,0 +1,7 @@
+{
+  "name": "quota-pace",
+  "version": "0.4.0",
+  "description": "Session and weekly quotas above the prompt, with the gap between % used and time elapsed.",
+  "author": { "name": "Csimo" },
+  "types": "./types/index.d.ts"
+}

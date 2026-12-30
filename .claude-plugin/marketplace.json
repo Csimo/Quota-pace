@@ -1,0 +1,8 @@
+{
+  "name": "quota-pace",
+  "description": "Session and weekly quotas above the prompt, with the gap between % used and time elapsed.",
+  "owner": { "name": "Csimo" },
+  "plugins": [
+    { "name": "quota-pace", "source": "./quota-pace" }
+  ]
+}
