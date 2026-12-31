@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- Logo at the top of the README, in light and dark versions. The mod itself is unchanged.
+
 ## 0.4.0
 
 First public version.
