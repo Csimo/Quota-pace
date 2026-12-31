@@ -1,8 +1,5 @@
 <h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
-    <img src="docs/logo-light.svg" alt="quota-pace" width="360">
-  </picture>
+  <img src="docs/logo-readme.svg" alt="quota-pace" width="400">
 </h1>
 
 A Claude Code mod that shows your session (5-hour) and weekly quotas above the prompt, and tells you
