@@ -3,7 +3,7 @@
 ## Problem
 
 Claude Code quotas are given as a percentage used. That number alone does not say whether you are going
-too fast: 60% is fine the day before a reset and worrying the day after one. Quota-pace compares it with
+too fast: 60% is fine the day before a reset and worrying the day after one. quota-pace compares it with
 the share of the window that has elapsed and shows the difference.
 
 Principles:

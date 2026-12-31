@@ -1,7 +1,7 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
-    <img src="docs/logo-light.svg" alt="Quota-pace" width="360">
+    <img src="docs/logo-light.svg" alt="quota-pace" width="360">
   </picture>
 </h1>
 
@@ -45,7 +45,7 @@ countdown, then the % used, and keeps the gap.
 In a Claude Code session in the terminal, type:
 
 ```
-/plugin install quota-pace --marketplace Csimo/Quota-pace
+/plugin install quota-pace --marketplace Csimo/quota-pace
 ```
 
 Answer `y` to add the marketplace, choose a scope, then open a new session. The band says `waiting`
