@@ -1,4 +1,6 @@
-# Quota-pace
+<h1>
+  <img src="docs/logo-readme.svg" alt="Quota-pace" width="400">
+</h1>
 
 A Claude Code mod that shows your session (5-hour) and weekly quotas above the prompt, and tells you
 whether you are using them faster than time is passing.
