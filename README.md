@@ -1,5 +1,5 @@
 <h1>
-  <img src="docs/logo-readme.svg" alt="quota-pace" width="400">
+  <img src="docs/logo-readme.svg" alt="Quota-pace" width="400">
 </h1>
 
 A Claude Code mod that shows your session (5-hour) and weekly quotas above the prompt, and tells you
@@ -42,7 +42,7 @@ countdown, then the % used, and keeps the gap.
 In a Claude Code session in the terminal, type:
 
 ```
-/plugin install quota-pace --marketplace Csimo/quota-pace
+/plugin install quota-pace --marketplace Csimo/Quota-pace
 ```
 
 Answer `y` to add the marketplace, choose a scope, then open a new session. The band says `waiting`

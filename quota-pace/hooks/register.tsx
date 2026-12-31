@@ -1,4 +1,4 @@
-// quota-pace: the Session and Week quotas above the prompt, with their pace.
+// Quota-pace: the Session and Week quotas above the prompt, with their pace.
 //
 //   turn.complete (with usage) ─┐
 //   session.measure ────────────┴─> dated reading ─> merge ─> $.store ─┐
