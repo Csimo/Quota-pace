@@ -5,6 +5,9 @@
 A Claude Code mod that shows your session (5-hour) and weekly quotas above the prompt, and tells you
 whether you are using them faster than time is passing.
 
+<img src="docs/quota-pace.gif" width="800"
+  alt="The same 60% used is 20 points too fast with 40% of the week gone, and 20 points to spare with 80% gone. Quota-pace shows that gap above the prompt and updates it after every Claude response.">
+
 ```
 Session   -15 pts   ━━━─│──────   30%   resets in 2h 45m
 Week      +20 pts   ━━━━│━━────   60%   resets in 4d 4h
